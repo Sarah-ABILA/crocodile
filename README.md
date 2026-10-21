@@ -102,4 +102,4 @@ Le projet est déployé sur **Vercel** avec une intégration GitHub continue. Ch
 
 ---
 
-_Sarah Abila — Hyères (83) — [LinkedIn](https://linkedin.com/in/sarah-abila-278041378) — [GitHub](https://github.com/Sarah-ABILA)_
+_Sarah Abila — Hyères (83) — [LinkedIn](https://linkedin.com/in/sarah-abila) — [GitHub](https://github.com/Sarah-ABILA)_
